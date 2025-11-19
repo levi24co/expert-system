@@ -1,0 +1,357 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    background-color: rgb(231, 233, 235);
+    
+}
+
+.container{
+    margin: auto;
+    overflow: hidden;
+    width: 80%;
+    max-width: 1100px;
+}
+
+header{
+    
+    background-color: rgb(0, 59, 91);
+    padding-top: 30px;
+    min-height: 30px;
+    border-bottom: 5px orange solid;
+    color: orange;
+
+} 
+
+header a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+
+header li{
+    list-style-type: none;
+    display: inline  ;
+    align-items: center;
+    color: goldenrod;
+    padding-bottom: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+    margin-left: 70px;
+    
+}
+
+header a{
+    justify-content: center;
+    align-items: center;
+
+}
+
+#branding{
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-left: 390px;
+    text-transform: uppercase;
+}
+
+header li  :hover{
+    color: orange;
+    
+}
+
+#showcase{
+    background: url(images/coding.png) no-repeat;
+    line-height: 100pxpx;
+    background-position: center;
+    background-size: cover ;
+    align-items: center;
+    padding: 70px ;
+    
+    
+    
+
+}
+
+#showcase h1{
+    color: white;
+    align-items: center;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#showcase p{
+    color: white;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    
+
+}
+
+#research{
+    width: 100px;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: orange;
+    border: none ;
+    margin-left: 410px;
+    border-radius: 3px;
+    cursor: pointer;
+
+    
+}
+
+#about-me{
+    
+   min-height: 400px;
+
+    margin-top: 30px;
+    width: 100%;
+    background-color: rgb(235, 237, 239);
+    border: none;
+    
+
+
+}
+
+#about-me h2{
+    margin-bottom: 0;
+    color: black;
+}
+
+#about-me p {
+    float: left;
+    width: 60%;
+    line-height: 25px;
+    font-size: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-transform: lowercase;
+    color: black;
+    
+
+}
+
+#about-me img{
+    float: right;
+    width: 240px;
+    padding-bottom: 50px;
+    
+}
+
+#boxes h2{
+    margin-left: 90px;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-top: 30px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    font-size: 40px;
+    text-align: center;
+    justify-content: center;
+    
+
+    
+}
+
+ 
+
+#boxes .container{
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between; 
+  flex-wrap: wrap; 
+  gap: 20px;
+  padding-bottom: 30px;
+  
+}
+
+#boxes{
+    background-color: rgb(239, 238, 236);
+}
+
+.box {
+    justify-content: center;
+  background: rgb(214, 232, 243);
+  flex: 1; 
+  min-width: 20 0px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 0;
+  cursor: pointer;
+}
+
+
+.box img{
+    width: 80px;
+    padding-right: 30px;
+}
+
+
+
+
+#newsletter{
+    align-items: center;
+    text-align: left;
+    
+    justify-content: center;
+    margin-left: 340px;
+}
+
+#newsletter h1{
+    font-size: 25px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold ;
+
+
+}
+
+#newsletter .container{
+    width: 450px;
+    margin-left: 79px;
+}
+
+#newsletter .container p{
+    font-weight: normal;
+    text-transform: capitalize;
+    text-align: center;
+    padding-right: 19   px;
+}
+
+#newsletter .container input[type="email"]{
+    width: 260px;
+    height: 30px;
+    border: orange;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    border-radius: orange ;
+   
+}
+
+#newsletter .container ::placeholder {
+    color: white;
+    padding-left: 5px;
+    font-weight: bold;
+
+}
+
+#newsletter button {
+    width: 120px;
+    align-items: center;
+    margin-top: 15px;
+    height: 25px;
+    margin-left: 150px;
+    background-color: orange;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-weight: bold;
+}
+
+footer{
+    background-color: rgb(0, 59, 91);
+    text-align: center;
+    line-height: 50px;
+    color: white;
+
+
+}
+
+footer  :hover{
+    color:orange;
+    background-color: rgb(168, 168, 168);
+    
+}
+
+#shape{
+    min-height: 50px;
+    width: 100%;
+    background-color: orange;
+    position: absolute;
+    
+
+}
+
+#shape h2{
+    margin: 0;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#about-me h1{
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+#skills{
+    
+    margin: 15px;
+    text-align: center;
+    min-height: 20vh;
+    
+    
+}
+
+#skills .container{
+    border-radius: 5px;
+    width: 100%;
+    background-color: rgb(227, 228, 230);
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    margin-left: 70px;
+}
+
+#skills h2{
+    text-align: center;
+    align-items: center;
+    text-transform: uppercase;
+
+}
+
+#table .container{
+
+    width: 98%;
+
+
+}
+
+#interested{
+    align-items: center;
+    text-align: center;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: capitalize;
+    line-height: 1.6em;
+
+}
+
+
+#interested .container ul {
+    list-style: none;
+
+
+    
+}
+
